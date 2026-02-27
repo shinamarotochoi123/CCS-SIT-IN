@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CCS Sit-in - Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f4f4; }
+        .navbar { background-color: #6a1b9a; color: white; padding: 15px; display: flex; justify-content: space-between; }
+        .announcement-box { background-color: #6a1b9a; color: white; margin: 20px; padding: 20px; border-radius: 8px; }
+        .stats { display: flex; justify-content: space-around; padding: 20px; }
+        .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); width: 200px; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <span>CCS Sit-in Monitoring System</span>
+        <a href="/login" style="color: white; text-decoration: none;">Logout</a>
+    </div>
+    
+    <div class="announcement-box">
+        <h3>Announcements</h3>
+        <p>Welcome to the CCS Sit-in Monitoring System. Please ensure you log out before leaving the laboratory.</p>
+    </div>
+
+    <div class="stats">
+        <div class="card">
+            <h4>Remaining Sessions</h4>
+            <p style="font-size: 24px; color: #6a1b9a;">30</p>
+        </div>
+    </div>
+</body>
+</html>

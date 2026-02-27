@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sit-in Monitoring System - Login</title>
+    <style>
+        body { background-color: #00bcd4; font-family: Arial, sans-serif; display: flex; flex-direction: column; align-items: center; margin: 0; height: 100vh; }
+        .navbar { background-color: #6a1b9a; width: 100%; padding: 10px; color: white; display: flex; justify-content: space-between; }
+        .main-container { background: white; width: 850px; display: flex; margin-top: 50px; box-shadow: 0 5px 20px rgba(0,0,0,0.3); border-radius: 5px; overflow: hidden; }
+        .left-panel { background: #f4f4f4; width: 50%; padding: 40px; text-align: center; border-right: 5px solid #6a1b9a; }
+        .right-panel { width: 50%; padding: 40px; display: flex; flex-direction: column; justify-content: center; }
+        .logo { width: 200px; margin-bottom: 20px; }
+        input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 3px; box-sizing: border-box; }
+        .btn-login { background-color: #4285f4; color: white; border: none; padding: 12px; cursor: pointer; font-weight: bold; width: 100px; align-self: center; }
+        .links { font-size: 12px; display: flex; justify-content: space-between; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <span>College of Computer Studies Sit-in Monitoring System</span>
+        <div>Home | Community | About | Login | Register</div>
+    </div>
+
+    <div class="main-container">
+        <div class="left-panel">
+            <img src="/logo.jpg" alt="CCS Logo" class="logo">
+            <h2 style="color: #6a1b9a;">College of Computer Studies</h2>
+        </div>
+
+        <div class="right-panel">
+            <form action="/login" method="POST">
+                <label>Enter a valid ID number</label>
+                <input type="text" name="idNumber" placeholder="ID Number" required>
+                
+                <label>Enter password</label>
+                <input type="password" name="password" placeholder="Password" required>
+                
+                <div class="links">
+                    <label><input type="checkbox" style="width: auto;"> Remember me</label>
+                    <a href="#">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="btn-login">Login</button>
+                <p style="font-size: 12px; text-align: center;">Don't have an account? <a href="/register">Register</a></p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
